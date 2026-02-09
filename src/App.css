@@ -1,0 +1,70 @@
+.bubble {
+  box-sizing: border-box;
+  width: min(420px, 78vw);
+
+  background: #ffffff;
+  color: #111111;
+
+  border: 2px solid rgba(0, 0, 0, 0.75);
+  border-radius: 18px;
+
+  padding: 14px 16px;
+  box-shadow: 0 14px 34px rgba(0, 0, 0, 0.35);
+
+  text-align: left;
+  user-select: none;
+}
+
+.bubble-kicker {
+  font-size: 12px;
+  opacity: 0.75;
+  margin-bottom: 2px;
+}
+
+.bubble-name {
+  font-size: 16px;
+  font-weight: 800;
+  margin-bottom: 8px;
+}
+
+.bubble-text {
+  font-size: 13px;
+  line-height: 1.4;
+  margin-bottom: 10px;
+}
+
+/* bullets prolijos y adentro del globo */
+.bubble-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.bubble-list li {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+.bubble-list li::before {
+  content: "•";
+  font-size: 18px;
+  line-height: 1;
+}
+
+/* colita del globo */
+.bubble::after {
+  content: "";
+  position: absolute;
+  width: 12px;
+  height: 12px;
+  background: #ffffff;
+  border-left: 2px solid rgba(0, 0, 0, 0.75);
+  border-bottom: 2px solid rgba(0, 0, 0, 0.75);
+  transform: rotate(45deg);
+  left: 50%;
+  bottom: -7px;
+  margin-left: -6px;
+}
